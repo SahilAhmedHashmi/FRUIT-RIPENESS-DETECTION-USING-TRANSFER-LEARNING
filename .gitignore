@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# Allow only these files
+!ripeness_detector.ipynb
+!README.md
+!requirements.txt
+!.env
+!.gitignore
